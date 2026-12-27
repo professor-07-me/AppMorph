@@ -1,0 +1,50 @@
+{
+  "1": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x86), built on linux"
+  },
+  "2": {
+    "result": "passed",
+    "evidence": "covered by the sample for #4: Valid PE executable (x86), built on linux"
+  },
+  "3": {
+    "result": "passed",
+    "evidence": "covered by the sample for #4: Valid PE executable (x86), built on linux"
+  },
+  "4": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x86), built on linux"
+  },
+  "5": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x86), built on linux"
+  },
+  "8": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x86), built on linux"
+  },
+  "72": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x86), built on linux"
+  },
+  "81": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x86), built on linux"
+  },
+  "144": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x86), built on linux"
+  },
+  "202": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x86), built on linux"
+  },
+  "312": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x64), built on linux, launched under Wine"
+  },
+  "314": {
+    "result": "passed",
+    "evidence": "Valid PE executable (x64), built on linux, launched under Wine"
+  }
+}

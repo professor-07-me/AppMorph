@@ -1,0 +1,3935 @@
+[
+ {
+  "id": 1,
+  "category": "Web: core",
+  "combination": "HTML only",
+  "projectType": "Static website / simple app",
+  "approach": "Electron or WebView wrapper",
+  "notes": "Needs an entry HTML file.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 2,
+  "category": "Web: core",
+  "combination": "HTML + CSS",
+  "projectType": "Styled website / UI",
+  "approach": "Electron or WebView wrapper",
+  "notes": "Local stylesheets and assets must be included.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 3,
+  "category": "Web: core",
+  "combination": "HTML + JavaScript",
+  "projectType": "Interactive website / tool",
+  "approach": "Electron or WebView wrapper",
+  "notes": "Client-side JavaScript only.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 4,
+  "category": "Web: core",
+  "combination": "HTML + CSS + JavaScript",
+  "projectType": "Interactive web application / game",
+  "approach": "Electron or WebView wrapper",
+  "notes": "Current Any2EXE target category.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 5,
+  "category": "Web: core",
+  "combination": "HTML + CSS + TypeScript",
+  "projectType": "Typed frontend",
+  "approach": "Compile TypeScript, then Electron/WebView wrapper",
+  "notes": "Requires a build step.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 6,
+  "category": "Web: core",
+  "combination": "HTML + CSS + JavaScript + JSON",
+  "projectType": "Config-driven web app",
+  "approach": "Electron or WebView wrapper",
+  "notes": "JSON used as local data/config.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 7,
+  "category": "Web: core",
+  "combination": "HTML + CSS + JavaScript + SVG",
+  "projectType": "Vector-rich web app",
+  "approach": "Electron or WebView wrapper",
+  "notes": "Include SVG assets and fonts.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 8,
+  "category": "Web: core",
+  "combination": "HTML + CSS + JavaScript + Canvas",
+  "projectType": "Canvas app / browser game",
+  "approach": "Electron or WebView wrapper",
+  "notes": "Canvas runs in Chromium.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 9,
+  "category": "Web: core",
+  "combination": "HTML + CSS + JavaScript + WebGL",
+  "projectType": "3D / GPU web app",
+  "approach": "Electron or WebView wrapper",
+  "notes": "GPU/runtime compatibility should be tested.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 10,
+  "category": "Web: core",
+  "combination": "HTML + CSS + JavaScript + WebAssembly",
+  "projectType": "High-performance web app",
+  "approach": "Electron/WebView wrapper with WASM assets",
+  "notes": "Include .wasm files and correct MIME/runtime handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 11,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Bootstrap + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 12,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Tailwind CSS + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 13,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Bulma + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 14,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Foundation + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 15,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Materialize + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 16,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Pico.css + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 17,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + UIkit + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 18,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Semantic UI + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 19,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Skeleton + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 20,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Pure.css + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 21,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Milligram + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 22,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Spectre.css + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 23,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Primer CSS + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 24,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Material Design Lite + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 25,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Chakra UI (React) + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 26,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Material UI (React) + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 27,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Ant Design (React) + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 28,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Mantine (React) + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 29,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + DaisyUI + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 30,
+  "category": "Web: CSS/UI frameworks",
+  "combination": "HTML + Flowbite + JavaScript",
+  "projectType": "Styled frontend / UI",
+  "approach": "Build if needed, then Electron/WebView wrapper",
+  "notes": "Some UI systems require React/Vue or a package build.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 31,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + jQuery",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 32,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Alpine.js",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 33,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + HTMX",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 34,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Stimulus",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 35,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Lit",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 36,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Stencil",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 37,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Web Components",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 38,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Mithril",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 39,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Backbone.js",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 40,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Knockout.js",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 41,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Vanilla JS modules",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 42,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + RequireJS",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 43,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Dojo Toolkit",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 44,
+  "category": "Web: JavaScript libraries",
+  "combination": "HTML + CSS + Ext JS",
+  "projectType": "Interactive frontend",
+  "approach": "Bundle/build if needed, then Electron/WebView wrapper",
+  "notes": "Check licensing and dependency/runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 45,
+  "category": "Web: CSS preprocessors",
+  "combination": "HTML + Sass/SCSS + JavaScript",
+  "projectType": "Frontend with compiled styles",
+  "approach": "Compile styles, then Electron/WebView wrapper",
+  "notes": "Preprocessor source generally needs a build step.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 46,
+  "category": "Web: CSS preprocessors",
+  "combination": "HTML + Less + JavaScript",
+  "projectType": "Frontend with compiled styles",
+  "approach": "Compile styles, then Electron/WebView wrapper",
+  "notes": "Preprocessor source generally needs a build step.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 47,
+  "category": "Web: CSS preprocessors",
+  "combination": "HTML + Stylus + JavaScript",
+  "projectType": "Frontend with compiled styles",
+  "approach": "Compile styles, then Electron/WebView wrapper",
+  "notes": "Preprocessor source generally needs a build step.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 48,
+  "category": "Web: CSS preprocessors",
+  "combination": "HTML + PostCSS + JavaScript",
+  "projectType": "Frontend with compiled styles",
+  "approach": "Compile styles, then Electron/WebView wrapper",
+  "notes": "Preprocessor source generally needs a build step.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 49,
+  "category": "Frontend frameworks",
+  "combination": "React + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 50,
+  "category": "Frontend frameworks",
+  "combination": "React + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 51,
+  "category": "Frontend frameworks",
+  "combination": "Vue + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 52,
+  "category": "Frontend frameworks",
+  "combination": "Vue + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 53,
+  "category": "Frontend frameworks",
+  "combination": "Angular + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 54,
+  "category": "Frontend frameworks",
+  "combination": "Svelte + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 55,
+  "category": "Frontend frameworks",
+  "combination": "Svelte + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 56,
+  "category": "Frontend frameworks",
+  "combination": "SolidJS + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 57,
+  "category": "Frontend frameworks",
+  "combination": "SolidJS + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 58,
+  "category": "Frontend frameworks",
+  "combination": "Preact + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 59,
+  "category": "Frontend frameworks",
+  "combination": "Preact + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 60,
+  "category": "Frontend frameworks",
+  "combination": "Qwik + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 61,
+  "category": "Frontend frameworks",
+  "combination": "Astro + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 62,
+  "category": "Frontend frameworks",
+  "combination": "Astro + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 63,
+  "category": "Frontend frameworks",
+  "combination": "Ember.js + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 64,
+  "category": "Frontend frameworks",
+  "combination": "Ember.js + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 65,
+  "category": "Frontend frameworks",
+  "combination": "Lit + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 66,
+  "category": "Frontend frameworks",
+  "combination": "Lit + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 67,
+  "category": "Frontend frameworks",
+  "combination": "Marko + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 68,
+  "category": "Frontend frameworks",
+  "combination": "Marko + TypeScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 69,
+  "category": "Frontend frameworks",
+  "combination": "Mithril + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 70,
+  "category": "Frontend frameworks",
+  "combination": "Backbone.js + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 71,
+  "category": "Frontend frameworks",
+  "combination": " htmx + HTML + JavaScript",
+  "projectType": "Frontend application",
+  "approach": "Run framework production build, package output in Electron/WebView",
+  "notes": "Static output is easiest; SSR/server features need extra runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 72,
+  "category": "Frontend build-tool combinations",
+  "combination": "React + Vite",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 73,
+  "category": "Frontend build-tool combinations",
+  "combination": "React + Webpack",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 74,
+  "category": "Frontend build-tool combinations",
+  "combination": "React + Parcel",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 75,
+  "category": "Frontend build-tool combinations",
+  "combination": "React + Rollup",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 76,
+  "category": "Frontend build-tool combinations",
+  "combination": "React + esbuild",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 77,
+  "category": "Frontend styling combinations",
+  "combination": "React + Tailwind CSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 78,
+  "category": "Frontend styling combinations",
+  "combination": "React + Bootstrap",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 79,
+  "category": "Frontend styling combinations",
+  "combination": "React + Sass/SCSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 80,
+  "category": "Frontend styling combinations",
+  "combination": "React + CSS Modules",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 81,
+  "category": "Frontend build-tool combinations",
+  "combination": "Vue + Vite",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 82,
+  "category": "Frontend build-tool combinations",
+  "combination": "Vue + Webpack",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 83,
+  "category": "Frontend build-tool combinations",
+  "combination": "Vue + Parcel",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 84,
+  "category": "Frontend build-tool combinations",
+  "combination": "Vue + Rollup",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 85,
+  "category": "Frontend build-tool combinations",
+  "combination": "Vue + esbuild",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 86,
+  "category": "Frontend styling combinations",
+  "combination": "Vue + Tailwind CSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 87,
+  "category": "Frontend styling combinations",
+  "combination": "Vue + Bootstrap",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 88,
+  "category": "Frontend styling combinations",
+  "combination": "Vue + Sass/SCSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 89,
+  "category": "Frontend styling combinations",
+  "combination": "Vue + CSS Modules",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 90,
+  "category": "Frontend build-tool combinations",
+  "combination": "Angular + Vite",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 91,
+  "category": "Frontend build-tool combinations",
+  "combination": "Angular + Webpack",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 92,
+  "category": "Frontend build-tool combinations",
+  "combination": "Angular + Parcel",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 93,
+  "category": "Frontend build-tool combinations",
+  "combination": "Angular + Rollup",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 94,
+  "category": "Frontend build-tool combinations",
+  "combination": "Angular + esbuild",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 95,
+  "category": "Frontend styling combinations",
+  "combination": "Angular + Tailwind CSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 96,
+  "category": "Frontend styling combinations",
+  "combination": "Angular + Bootstrap",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 97,
+  "category": "Frontend styling combinations",
+  "combination": "Angular + Sass/SCSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 98,
+  "category": "Frontend styling combinations",
+  "combination": "Angular + CSS Modules",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 99,
+  "category": "Frontend build-tool combinations",
+  "combination": "Svelte + Vite",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 100,
+  "category": "Frontend build-tool combinations",
+  "combination": "Svelte + Webpack",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 101,
+  "category": "Frontend build-tool combinations",
+  "combination": "Svelte + Parcel",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 102,
+  "category": "Frontend build-tool combinations",
+  "combination": "Svelte + Rollup",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 103,
+  "category": "Frontend build-tool combinations",
+  "combination": "Svelte + esbuild",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 104,
+  "category": "Frontend styling combinations",
+  "combination": "Svelte + Tailwind CSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 105,
+  "category": "Frontend styling combinations",
+  "combination": "Svelte + Bootstrap",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 106,
+  "category": "Frontend styling combinations",
+  "combination": "Svelte + Sass/SCSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 107,
+  "category": "Frontend styling combinations",
+  "combination": "Svelte + CSS Modules",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 108,
+  "category": "Frontend build-tool combinations",
+  "combination": "SolidJS + Vite",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 109,
+  "category": "Frontend build-tool combinations",
+  "combination": "SolidJS + Webpack",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 110,
+  "category": "Frontend build-tool combinations",
+  "combination": "SolidJS + Parcel",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 111,
+  "category": "Frontend build-tool combinations",
+  "combination": "SolidJS + Rollup",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 112,
+  "category": "Frontend build-tool combinations",
+  "combination": "SolidJS + esbuild",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 113,
+  "category": "Frontend styling combinations",
+  "combination": "SolidJS + Tailwind CSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 114,
+  "category": "Frontend styling combinations",
+  "combination": "SolidJS + Bootstrap",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 115,
+  "category": "Frontend styling combinations",
+  "combination": "SolidJS + Sass/SCSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 116,
+  "category": "Frontend styling combinations",
+  "combination": "SolidJS + CSS Modules",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 117,
+  "category": "Frontend build-tool combinations",
+  "combination": "Preact + Vite",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 118,
+  "category": "Frontend build-tool combinations",
+  "combination": "Preact + Webpack",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 119,
+  "category": "Frontend build-tool combinations",
+  "combination": "Preact + Parcel",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 120,
+  "category": "Frontend build-tool combinations",
+  "combination": "Preact + Rollup",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 121,
+  "category": "Frontend build-tool combinations",
+  "combination": "Preact + esbuild",
+  "projectType": "Bundled frontend application",
+  "approach": "Run production build, package generated output",
+  "notes": "Build tool is a development/build dependency, not necessarily a runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 122,
+  "category": "Frontend styling combinations",
+  "combination": "Preact + Tailwind CSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 123,
+  "category": "Frontend styling combinations",
+  "combination": "Preact + Bootstrap",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 124,
+  "category": "Frontend styling combinations",
+  "combination": "Preact + Sass/SCSS",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 125,
+  "category": "Frontend styling combinations",
+  "combination": "Preact + CSS Modules",
+  "projectType": "Styled frontend application",
+  "approach": "Build frontend, package generated output",
+  "notes": "Requires framework-compatible configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 126,
+  "category": "Frontend meta-frameworks",
+  "combination": "Next.js + React",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 127,
+  "category": "Frontend meta-frameworks",
+  "combination": "Remix / React Router Framework + React",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 128,
+  "category": "Frontend meta-frameworks",
+  "combination": "Gatsby + React",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 129,
+  "category": "Frontend meta-frameworks",
+  "combination": "RedwoodJS + React",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 130,
+  "category": "Frontend meta-frameworks",
+  "combination": "Nuxt + Vue",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 131,
+  "category": "Frontend meta-frameworks",
+  "combination": "Quasar + Vue",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 132,
+  "category": "Frontend meta-frameworks",
+  "combination": "VuePress + Vue",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 133,
+  "category": "Frontend meta-frameworks",
+  "combination": "Gridsome + Vue",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 134,
+  "category": "Frontend meta-frameworks",
+  "combination": "SvelteKit + Svelte",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 135,
+  "category": "Frontend meta-frameworks",
+  "combination": "Astro + React",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 136,
+  "category": "Frontend meta-frameworks",
+  "combination": "Astro + Vue",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 137,
+  "category": "Frontend meta-frameworks",
+  "combination": "Astro + Svelte",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 138,
+  "category": "Frontend meta-frameworks",
+  "combination": "Astro + SolidJS",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 139,
+  "category": "Frontend meta-frameworks",
+  "combination": "Astro + Preact",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 140,
+  "category": "Frontend meta-frameworks",
+  "combination": "Analog + Angular",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 141,
+  "category": "Frontend meta-frameworks",
+  "combination": "AnalogJS + Angular",
+  "projectType": "SSR/SSG or hybrid web application",
+  "approach": "Static export where possible; otherwise bundle server runtime with app",
+  "notes": "SSR, API routes, adapters and server-side features need extra packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 142,
+  "category": "JavaScript / server runtime",
+  "combination": "Vanilla JavaScript + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 143,
+  "category": "JavaScript / server runtime",
+  "combination": "TypeScript + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 144,
+  "category": "JavaScript / server runtime",
+  "combination": "Express + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 145,
+  "category": "JavaScript / server runtime",
+  "combination": "Fastify + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 146,
+  "category": "JavaScript / server runtime",
+  "combination": "Koa + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 147,
+  "category": "JavaScript / server runtime",
+  "combination": "Hono + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 148,
+  "category": "JavaScript / server runtime",
+  "combination": "NestJS + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 149,
+  "category": "JavaScript / server runtime",
+  "combination": "AdonisJS + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 150,
+  "category": "JavaScript / server runtime",
+  "combination": "Elysia + Node.js",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 151,
+  "category": "JavaScript / server runtime",
+  "combination": "Vanilla JavaScript + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 152,
+  "category": "JavaScript / server runtime",
+  "combination": "TypeScript + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 153,
+  "category": "JavaScript / server runtime",
+  "combination": "Express + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 154,
+  "category": "JavaScript / server runtime",
+  "combination": "Fastify + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 155,
+  "category": "JavaScript / server runtime",
+  "combination": "Koa + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 156,
+  "category": "JavaScript / server runtime",
+  "combination": "Hono + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 157,
+  "category": "JavaScript / server runtime",
+  "combination": "NestJS + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 158,
+  "category": "JavaScript / server runtime",
+  "combination": "AdonisJS + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 159,
+  "category": "JavaScript / server runtime",
+  "combination": "Elysia + Deno",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 160,
+  "category": "JavaScript / server runtime",
+  "combination": "Vanilla JavaScript + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 161,
+  "category": "JavaScript / server runtime",
+  "combination": "TypeScript + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 162,
+  "category": "JavaScript / server runtime",
+  "combination": "Express + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 163,
+  "category": "JavaScript / server runtime",
+  "combination": "Fastify + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 164,
+  "category": "JavaScript / server runtime",
+  "combination": "Koa + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 165,
+  "category": "JavaScript / server runtime",
+  "combination": "Hono + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 166,
+  "category": "JavaScript / server runtime",
+  "combination": "NestJS + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 167,
+  "category": "JavaScript / server runtime",
+  "combination": "AdonisJS + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 168,
+  "category": "JavaScript / server runtime",
+  "combination": "Elysia + Bun",
+  "projectType": "Backend / full-stack application",
+  "approach": "Bundle runtime or ship embedded runtime; launch local server in desktop shell",
+  "notes": "Needs port management, process lifecycle, local data storage and security.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 169,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + SQLite",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 170,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + PostgreSQL",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 171,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + MySQL",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 172,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + MariaDB",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 173,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + MongoDB",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 174,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + Redis",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 175,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + PouchDB",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 176,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + LowDB",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 177,
+  "category": "Web full-stack / data",
+  "combination": "Node.js + Express + NeDB",
+  "projectType": "Full-stack app with database",
+  "approach": "Package backend and configure local/remote database",
+  "notes": "Database server may need separate installation; SQLite is simpler to bundle.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 178,
+  "category": "Full-stack web combinations",
+  "combination": "React + Node.js + SQLite",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 179,
+  "category": "Full-stack web combinations",
+  "combination": "React + Node.js + PostgreSQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 180,
+  "category": "Full-stack web combinations",
+  "combination": "React + Node.js + MySQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 181,
+  "category": "Full-stack web combinations",
+  "combination": "React + Node.js + MongoDB",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 182,
+  "category": "Full-stack web combinations",
+  "combination": "Vue + Node.js + SQLite",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 183,
+  "category": "Full-stack web combinations",
+  "combination": "Vue + Node.js + PostgreSQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 184,
+  "category": "Full-stack web combinations",
+  "combination": "Vue + Node.js + MySQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 185,
+  "category": "Full-stack web combinations",
+  "combination": "Vue + Node.js + MongoDB",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 186,
+  "category": "Full-stack web combinations",
+  "combination": "Angular + Node.js + SQLite",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 187,
+  "category": "Full-stack web combinations",
+  "combination": "Angular + Node.js + PostgreSQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 188,
+  "category": "Full-stack web combinations",
+  "combination": "Angular + Node.js + MySQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 189,
+  "category": "Full-stack web combinations",
+  "combination": "Angular + Node.js + MongoDB",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 190,
+  "category": "Full-stack web combinations",
+  "combination": "SvelteKit + Node.js + SQLite",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 191,
+  "category": "Full-stack web combinations",
+  "combination": "SvelteKit + Node.js + PostgreSQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 192,
+  "category": "Full-stack web combinations",
+  "combination": "SvelteKit + Node.js + MySQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 193,
+  "category": "Full-stack web combinations",
+  "combination": "SvelteKit + Node.js + MongoDB",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 194,
+  "category": "Full-stack web combinations",
+  "combination": "Next.js + Node.js + SQLite",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 195,
+  "category": "Full-stack web combinations",
+  "combination": "Next.js + Node.js + PostgreSQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 196,
+  "category": "Full-stack web combinations",
+  "combination": "Next.js + Node.js + MySQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 197,
+  "category": "Full-stack web combinations",
+  "combination": "Next.js + Node.js + MongoDB",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 198,
+  "category": "Full-stack web combinations",
+  "combination": "Nuxt + Node.js + SQLite",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 199,
+  "category": "Full-stack web combinations",
+  "combination": "Nuxt + Node.js + PostgreSQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 200,
+  "category": "Full-stack web combinations",
+  "combination": "Nuxt + Node.js + MySQL",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 201,
+  "category": "Full-stack web combinations",
+  "combination": "Nuxt + Node.js + MongoDB",
+  "projectType": "Full-stack application",
+  "approach": "Package frontend and backend; bundle/configure database",
+  "notes": "Remote database requires network/configuration; local DB needs data-path handling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 202,
+  "category": "Web-to-desktop shells",
+  "combination": "HTML/CSS/JavaScript + Electron",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 203,
+  "category": "Web-to-desktop shells",
+  "combination": "React + Electron",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 204,
+  "category": "Web-to-desktop shells",
+  "combination": "Vue + Electron",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 205,
+  "category": "Web-to-desktop shells",
+  "combination": "Angular + Electron",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 206,
+  "category": "Web-to-desktop shells",
+  "combination": "Svelte + Electron",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 207,
+  "category": "Web-to-desktop shells",
+  "combination": "HTML/CSS/JavaScript + Tauri",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 208,
+  "category": "Web-to-desktop shells",
+  "combination": "React + Tauri",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 209,
+  "category": "Web-to-desktop shells",
+  "combination": "Vue + Tauri",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 210,
+  "category": "Web-to-desktop shells",
+  "combination": "Angular + Tauri",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 211,
+  "category": "Web-to-desktop shells",
+  "combination": "Svelte + Tauri",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 212,
+  "category": "Web-to-desktop shells",
+  "combination": "HTML/CSS/JavaScript + NW.js",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 213,
+  "category": "Web-to-desktop shells",
+  "combination": "React + NW.js",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 214,
+  "category": "Web-to-desktop shells",
+  "combination": "Vue + NW.js",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 215,
+  "category": "Web-to-desktop shells",
+  "combination": "Angular + NW.js",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 216,
+  "category": "Web-to-desktop shells",
+  "combination": "Svelte + NW.js",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 217,
+  "category": "Web-to-desktop shells",
+  "combination": "HTML/CSS/JavaScript + Neutralinojs",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 218,
+  "category": "Web-to-desktop shells",
+  "combination": "React + Neutralinojs",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 219,
+  "category": "Web-to-desktop shells",
+  "combination": "Vue + Neutralinojs",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 220,
+  "category": "Web-to-desktop shells",
+  "combination": "Angular + Neutralinojs",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 221,
+  "category": "Web-to-desktop shells",
+  "combination": "Svelte + Neutralinojs",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 222,
+  "category": "Web-to-desktop shells",
+  "combination": "HTML/CSS/JavaScript + Photino",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 223,
+  "category": "Web-to-desktop shells",
+  "combination": "React + Photino",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 224,
+  "category": "Web-to-desktop shells",
+  "combination": "Vue + Photino",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 225,
+  "category": "Web-to-desktop shells",
+  "combination": "Angular + Photino",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 226,
+  "category": "Web-to-desktop shells",
+  "combination": "Svelte + Photino",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 227,
+  "category": "Web-to-desktop shells",
+  "combination": "HTML/CSS/JavaScript + WebView2 (.NET)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 228,
+  "category": "Web-to-desktop shells",
+  "combination": "React + WebView2 (.NET)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 229,
+  "category": "Web-to-desktop shells",
+  "combination": "Vue + WebView2 (.NET)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 230,
+  "category": "Web-to-desktop shells",
+  "combination": "Angular + WebView2 (.NET)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 231,
+  "category": "Web-to-desktop shells",
+  "combination": "Svelte + WebView2 (.NET)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 232,
+  "category": "Web-to-desktop shells",
+  "combination": "HTML/CSS/JavaScript + CEF (Chromium Embedded Framework)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 233,
+  "category": "Web-to-desktop shells",
+  "combination": "React + CEF (Chromium Embedded Framework)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 234,
+  "category": "Web-to-desktop shells",
+  "combination": "Vue + CEF (Chromium Embedded Framework)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 235,
+  "category": "Web-to-desktop shells",
+  "combination": "Angular + CEF (Chromium Embedded Framework)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 236,
+  "category": "Web-to-desktop shells",
+  "combination": "Svelte + CEF (Chromium Embedded Framework)",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 237,
+  "category": "Web-to-desktop shells",
+  "combination": "HTML/CSS/JavaScript + Ultralight",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 238,
+  "category": "Web-to-desktop shells",
+  "combination": "React + Ultralight",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 239,
+  "category": "Web-to-desktop shells",
+  "combination": "Vue + Ultralight",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 240,
+  "category": "Web-to-desktop shells",
+  "combination": "Angular + Ultralight",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 241,
+  "category": "Web-to-desktop shells",
+  "combination": "Svelte + Ultralight",
+  "projectType": "Desktop application using web UI",
+  "approach": "Use shell's native Windows packaging workflow",
+  "notes": "Not a simple static ZIP conversion; shell SDK/toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 242,
+  "category": "Python desktop GUI",
+  "combination": "Python + Tkinter",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 243,
+  "category": "Python desktop GUI",
+  "combination": "Python + PySide6",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 244,
+  "category": "Python desktop GUI",
+  "combination": "Python + PyQt6",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 245,
+  "category": "Python desktop GUI",
+  "combination": "Python + PyQt5",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 246,
+  "category": "Python desktop GUI",
+  "combination": "Python + Kivy",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 247,
+  "category": "Python desktop GUI",
+  "combination": "Python + Flet",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 248,
+  "category": "Python desktop GUI",
+  "combination": "Python + CustomTkinter",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 249,
+  "category": "Python desktop GUI",
+  "combination": "Python + wxPython",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 250,
+  "category": "Python desktop GUI",
+  "combination": "Python + PySimpleGUI",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 251,
+  "category": "Python desktop GUI",
+  "combination": "Python + Dear PyGui",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 252,
+  "category": "Python desktop GUI",
+  "combination": "Python +  toga / BeeWare",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 253,
+  "category": "Python desktop GUI",
+  "combination": "Python + PyGObject / GTK",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 254,
+  "category": "Python desktop GUI",
+  "combination": "Python + PyWebView",
+  "projectType": "Native / cross-platform desktop GUI",
+  "approach": "PyInstaller, Nuitka, cx_Freeze or Briefcase; then installer builder",
+  "notes": "Python runtime, native libraries and assets must be bundled.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 255,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Flask",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 256,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Django",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 257,
+  "category": "Python web / app frameworks",
+  "combination": "Python + FastAPI",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 258,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Streamlit",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 259,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Dash",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 260,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Panel",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 261,
+  "category": "Python web / app frameworks",
+  "combination": "Python + NiceGUI",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 262,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Reflex",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 263,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Gradio",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 264,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Shiny for Python",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 265,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Bottle",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 266,
+  "category": "Python web / app frameworks",
+  "combination": "Python + CherryPy",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 267,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Tornado",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 268,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Sanic",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 269,
+  "category": "Python web / app frameworks",
+  "combination": "Python + Quart",
+  "projectType": "Local web app / backend",
+  "approach": "Bundle Python runtime and launch local server inside desktop shell",
+  "notes": "May require browser shell, server lifecycle, ports and data persistence.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 270,
+  "category": "Python games / graphics",
+  "combination": "Python + Pygame",
+  "projectType": "Game / graphics application",
+  "approach": "Use engine's export or PyInstaller/Nuitka where supported",
+  "notes": "Native dependencies and game assets need testing.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 271,
+  "category": "Python games / graphics",
+  "combination": "Python + Arcade",
+  "projectType": "Game / graphics application",
+  "approach": "Use engine's export or PyInstaller/Nuitka where supported",
+  "notes": "Native dependencies and game assets need testing.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 272,
+  "category": "Python games / graphics",
+  "combination": "Python + Panda3D",
+  "projectType": "Game / graphics application",
+  "approach": "Use engine's export or PyInstaller/Nuitka where supported",
+  "notes": "Native dependencies and game assets need testing.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 273,
+  "category": "Python games / graphics",
+  "combination": "Python + Ursina",
+  "projectType": "Game / graphics application",
+  "approach": "Use engine's export or PyInstaller/Nuitka where supported",
+  "notes": "Native dependencies and game assets need testing.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 274,
+  "category": "Python games / graphics",
+  "combination": "Python + Pyglet",
+  "projectType": "Game / graphics application",
+  "approach": "Use engine's export or PyInstaller/Nuitka where supported",
+  "notes": "Native dependencies and game assets need testing.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 275,
+  "category": "Python games / graphics",
+  "combination": "Python + Ren'Py",
+  "projectType": "Game / graphics application",
+  "approach": "Use engine's export or PyInstaller/Nuitka where supported",
+  "notes": "Native dependencies and game assets need testing.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 276,
+  "category": "Python games / graphics",
+  "combination": "Python + Godot Python integration",
+  "projectType": "Game / graphics application",
+  "approach": "Use engine's export or PyInstaller/Nuitka where supported",
+  "notes": "Native dependencies and game assets need testing.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 277,
+  "category": "Python specialist applications",
+  "combination": "Python + Pandas + NumPy",
+  "projectType": "Data / AI / scientific desktop tool",
+  "approach": "Bundle with PyInstaller/Nuitka or dedicated runtime",
+  "notes": "Large dependencies, model files, GPU and licensing can complicate packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 278,
+  "category": "Python specialist applications",
+  "combination": "Python + Matplotlib",
+  "projectType": "Data / AI / scientific desktop tool",
+  "approach": "Bundle with PyInstaller/Nuitka or dedicated runtime",
+  "notes": "Large dependencies, model files, GPU and licensing can complicate packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 279,
+  "category": "Python specialist applications",
+  "combination": "Python + OpenCV",
+  "projectType": "Data / AI / scientific desktop tool",
+  "approach": "Bundle with PyInstaller/Nuitka or dedicated runtime",
+  "notes": "Large dependencies, model files, GPU and licensing can complicate packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 280,
+  "category": "Python specialist applications",
+  "combination": "Python + PyTorch",
+  "projectType": "Data / AI / scientific desktop tool",
+  "approach": "Bundle with PyInstaller/Nuitka or dedicated runtime",
+  "notes": "Large dependencies, model files, GPU and licensing can complicate packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 281,
+  "category": "Python specialist applications",
+  "combination": "Python + TensorFlow",
+  "projectType": "Data / AI / scientific desktop tool",
+  "approach": "Bundle with PyInstaller/Nuitka or dedicated runtime",
+  "notes": "Large dependencies, model files, GPU and licensing can complicate packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 282,
+  "category": "Python specialist applications",
+  "combination": "Python + Scikit-learn",
+  "projectType": "Data / AI / scientific desktop tool",
+  "approach": "Bundle with PyInstaller/Nuitka or dedicated runtime",
+  "notes": "Large dependencies, model files, GPU and licensing can complicate packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 283,
+  "category": "Python specialist applications",
+  "combination": "Python + Jupyter / Voilà",
+  "projectType": "Data / AI / scientific desktop tool",
+  "approach": "Bundle with PyInstaller/Nuitka or dedicated runtime",
+  "notes": "Large dependencies, model files, GPU and licensing can complicate packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 284,
+  "category": "Java desktop",
+  "combination": "Java + Swing",
+  "projectType": "Desktop GUI application",
+  "approach": "jpackage or native-image (GraalVM), then installer",
+  "notes": "JRE/JDK runtime and native modules may be required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 285,
+  "category": "Java desktop",
+  "combination": "Java + JavaFX",
+  "projectType": "Desktop GUI application",
+  "approach": "jpackage or native-image (GraalVM), then installer",
+  "notes": "JRE/JDK runtime and native modules may be required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 286,
+  "category": "Java desktop",
+  "combination": "Java + SWT",
+  "projectType": "Desktop GUI application",
+  "approach": "jpackage or native-image (GraalVM), then installer",
+  "notes": "JRE/JDK runtime and native modules may be required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 287,
+  "category": "Java desktop",
+  "combination": "Java + AWT",
+  "projectType": "Desktop GUI application",
+  "approach": "jpackage or native-image (GraalVM), then installer",
+  "notes": "JRE/JDK runtime and native modules may be required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 288,
+  "category": "Java desktop",
+  "combination": "Java + Compose Multiplatform",
+  "projectType": "Desktop GUI application",
+  "approach": "jpackage or native-image (GraalVM), then installer",
+  "notes": "JRE/JDK runtime and native modules may be required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 289,
+  "category": "Java backend / web",
+  "combination": "Java + Spring Boot",
+  "projectType": "Backend / local web application",
+  "approach": "Bundle JRE or native-image; launch local server",
+  "notes": "Server and database configuration needed.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 290,
+  "category": "Java backend / web",
+  "combination": "Java + Quarkus",
+  "projectType": "Backend / local web application",
+  "approach": "Bundle JRE or native-image; launch local server",
+  "notes": "Server and database configuration needed.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 291,
+  "category": "Java backend / web",
+  "combination": "Java + Micronaut",
+  "projectType": "Backend / local web application",
+  "approach": "Bundle JRE or native-image; launch local server",
+  "notes": "Server and database configuration needed.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 292,
+  "category": "Java backend / web",
+  "combination": "Java + Jakarta EE",
+  "projectType": "Backend / local web application",
+  "approach": "Bundle JRE or native-image; launch local server",
+  "notes": "Server and database configuration needed.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 293,
+  "category": "Java backend / web",
+  "combination": "Java + Vert.x",
+  "projectType": "Backend / local web application",
+  "approach": "Bundle JRE or native-image; launch local server",
+  "notes": "Server and database configuration needed.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 294,
+  "category": "Java backend / web",
+  "combination": "Java + Vaadin",
+  "projectType": "Backend / local web application",
+  "approach": "Bundle JRE or native-image; launch local server",
+  "notes": "Server and database configuration needed.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 295,
+  "category": "Java backend / web",
+  "combination": "Java + Javalin",
+  "projectType": "Backend / local web application",
+  "approach": "Bundle JRE or native-image; launch local server",
+  "notes": "Server and database configuration needed.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 296,
+  "category": "Java backend / web",
+  "combination": "Java + Spark Java",
+  "projectType": "Backend / local web application",
+  "approach": "Bundle JRE or native-image; launch local server",
+  "notes": "Server and database configuration needed.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 297,
+  "category": "Java build systems",
+  "combination": "Java + Maven",
+  "projectType": "Java project build",
+  "approach": "Build artifact then jpackage/native-image",
+  "notes": "Build tool alone is not an application framework.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 298,
+  "category": "Java build systems",
+  "combination": "Java + Gradle",
+  "projectType": "Java project build",
+  "approach": "Build artifact then jpackage/native-image",
+  "notes": "Build tool alone is not an application framework.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 299,
+  "category": "C++ desktop GUI",
+  "combination": "C++ + Qt",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile Windows binary; bundle DLLs/assets; create NSIS/MSI installer",
+  "notes": "Compiler, ABI, runtime DLL and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 300,
+  "category": "C++ desktop GUI",
+  "combination": "C++ + wxWidgets",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile Windows binary; bundle DLLs/assets; create NSIS/MSI installer",
+  "notes": "Compiler, ABI, runtime DLL and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 301,
+  "category": "C++ desktop GUI",
+  "combination": "C++ + GTK",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile Windows binary; bundle DLLs/assets; create NSIS/MSI installer",
+  "notes": "Compiler, ABI, runtime DLL and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 302,
+  "category": "C++ desktop GUI",
+  "combination": "C++ + Dear ImGui",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile Windows binary; bundle DLLs/assets; create NSIS/MSI installer",
+  "notes": "Compiler, ABI, runtime DLL and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 303,
+  "category": "C++ desktop GUI",
+  "combination": "C++ + FLTK",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile Windows binary; bundle DLLs/assets; create NSIS/MSI installer",
+  "notes": "Compiler, ABI, runtime DLL and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 304,
+  "category": "C++ desktop GUI",
+  "combination": "C++ + JUCE",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile Windows binary; bundle DLLs/assets; create NSIS/MSI installer",
+  "notes": "Compiler, ABI, runtime DLL and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 305,
+  "category": "C++ desktop GUI",
+  "combination": "C++ + Ultimate++",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile Windows binary; bundle DLLs/assets; create NSIS/MSI installer",
+  "notes": "Compiler, ABI, runtime DLL and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 306,
+  "category": "C++ desktop GUI",
+  "combination": "C++ +  nana",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile Windows binary; bundle DLLs/assets; create NSIS/MSI installer",
+  "notes": "Compiler, ABI, runtime DLL and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 307,
+  "category": "C/C++ graphics and games",
+  "combination": "C++ + SDL2",
+  "projectType": "Game / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "Graphics drivers, redistributables and assets need validation.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 308,
+  "category": "C/C++ graphics and games",
+  "combination": "C++ + SDL3",
+  "projectType": "Game / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "Graphics drivers, redistributables and assets need validation.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 309,
+  "category": "C/C++ graphics and games",
+  "combination": "C++ + SFML",
+  "projectType": "Game / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "Graphics drivers, redistributables and assets need validation.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 310,
+  "category": "C/C++ graphics and games",
+  "combination": "C++ + Raylib",
+  "projectType": "Game / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "Graphics drivers, redistributables and assets need validation.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 311,
+  "category": "C/C++ graphics and games",
+  "combination": "C++ + Allegro",
+  "projectType": "Game / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "Graphics drivers, redistributables and assets need validation.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 312,
+  "category": "C/C++ graphics and games",
+  "combination": "C++ + OpenGL",
+  "projectType": "Game / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "Graphics drivers, redistributables and assets need validation.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 313,
+  "category": "C/C++ graphics and games",
+  "combination": "C++ + Vulkan",
+  "projectType": "Game / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "Graphics drivers, redistributables and assets need validation.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 314,
+  "category": "C/C++ graphics and games",
+  "combination": "C++ + DirectX",
+  "projectType": "Game / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "Graphics drivers, redistributables and assets need validation.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 315,
+  "category": "C desktop / graphics",
+  "combination": "C + GTK",
+  "projectType": "Native GUI / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "C toolchain and runtime libraries required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 316,
+  "category": "C desktop / graphics",
+  "combination": "C + SDL2",
+  "projectType": "Native GUI / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "C toolchain and runtime libraries required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 317,
+  "category": "C desktop / graphics",
+  "combination": "C + Raylib",
+  "projectType": "Native GUI / graphics application",
+  "approach": "Compile native Windows executable and package dependencies",
+  "notes": "C toolchain and runtime libraries required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 318,
+  "category": "C# / .NET desktop",
+  "combination": "C# + WinForms",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 319,
+  "category": "C# / .NET desktop",
+  "combination": "C# + WPF",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 320,
+  "category": "C# / .NET desktop",
+  "combination": "C# + WinUI 3",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 321,
+  "category": "C# / .NET desktop",
+  "combination": "C# + MAUI",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 322,
+  "category": "C# / .NET desktop",
+  "combination": "C# + Avalonia",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 323,
+  "category": "C# / .NET desktop",
+  "combination": "C# + Uno Platform",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 324,
+  "category": "C# / .NET desktop",
+  "combination": "C# + Eto.Forms",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 325,
+  "category": "C# / .NET desktop",
+  "combination": "C# + GtkSharp",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 326,
+  "category": "C# / .NET desktop",
+  "combination": "C# + MonoGame",
+  "projectType": "Desktop GUI / game application",
+  "approach": "dotnet publish self-contained or MSIX; wrap with installer if needed",
+  "notes": "Target framework, architecture and native dependencies matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 327,
+  "category": "C# / .NET web and services",
+  "combination": "C# + ASP.NET Core",
+  "projectType": "Web app / service / hybrid desktop",
+  "approach": "Self-contained .NET publish; host locally if desktop wrapper required",
+  "notes": "Web services are not automatically desktop GUIs.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 328,
+  "category": "C# / .NET web and services",
+  "combination": "C# + Blazor",
+  "projectType": "Web app / service / hybrid desktop",
+  "approach": "Self-contained .NET publish; host locally if desktop wrapper required",
+  "notes": "Web services are not automatically desktop GUIs.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 329,
+  "category": "C# / .NET web and services",
+  "combination": "C# + Blazor Hybrid",
+  "projectType": "Web app / service / hybrid desktop",
+  "approach": "Self-contained .NET publish; host locally if desktop wrapper required",
+  "notes": "Web services are not automatically desktop GUIs.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 330,
+  "category": "C# / .NET web and services",
+  "combination": "C# + Orleans",
+  "projectType": "Web app / service / hybrid desktop",
+  "approach": "Self-contained .NET publish; host locally if desktop wrapper required",
+  "notes": "Web services are not automatically desktop GUIs.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 331,
+  "category": "C# / .NET web and services",
+  "combination": "C# + ServiceStack",
+  "projectType": "Web app / service / hybrid desktop",
+  "approach": "Self-contained .NET publish; host locally if desktop wrapper required",
+  "notes": "Web services are not automatically desktop GUIs.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 332,
+  "category": "C# games",
+  "combination": "C# + Unity",
+  "projectType": "Game application",
+  "approach": "Use engine's Windows build/export pipeline",
+  "notes": "Project must be built by its engine/toolchain.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 333,
+  "category": "C# games",
+  "combination": "C# + Stride",
+  "projectType": "Game application",
+  "approach": "Use engine's Windows build/export pipeline",
+  "notes": "Project must be built by its engine/toolchain.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 334,
+  "category": "C# games",
+  "combination": "C# + MonoGame",
+  "projectType": "Game application",
+  "approach": "Use engine's Windows build/export pipeline",
+  "notes": "Project must be built by its engine/toolchain.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 335,
+  "category": "Go desktop",
+  "combination": "Go + Fyne",
+  "projectType": "Desktop application",
+  "approach": "Compile Windows executable; bundle assets and installer",
+  "notes": "Go toolchain and platform-specific dependencies.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 336,
+  "category": "Go desktop",
+  "combination": "Go + Wails",
+  "projectType": "Desktop application",
+  "approach": "Compile Windows executable; bundle assets and installer",
+  "notes": "Go toolchain and platform-specific dependencies.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 337,
+  "category": "Go desktop",
+  "combination": "Go + Gio",
+  "projectType": "Desktop application",
+  "approach": "Compile Windows executable; bundle assets and installer",
+  "notes": "Go toolchain and platform-specific dependencies.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 338,
+  "category": "Go desktop",
+  "combination": "Go + Walk",
+  "projectType": "Desktop application",
+  "approach": "Compile Windows executable; bundle assets and installer",
+  "notes": "Go toolchain and platform-specific dependencies.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 339,
+  "category": "Go desktop",
+  "combination": "Go + WebView",
+  "projectType": "Desktop application",
+  "approach": "Compile Windows executable; bundle assets and installer",
+  "notes": "Go toolchain and platform-specific dependencies.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 340,
+  "category": "Rust desktop / games",
+  "combination": "Rust + egui",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Cargo build for Windows; bundle runtime assets and installer",
+  "notes": "Rust toolchain, native libraries and target configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 341,
+  "category": "Rust desktop / games",
+  "combination": "Rust + Slint",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Cargo build for Windows; bundle runtime assets and installer",
+  "notes": "Rust toolchain, native libraries and target configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 342,
+  "category": "Rust desktop / games",
+  "combination": "Rust + Iced",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Cargo build for Windows; bundle runtime assets and installer",
+  "notes": "Rust toolchain, native libraries and target configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 343,
+  "category": "Rust desktop / games",
+  "combination": "Rust + Tauri",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Cargo build for Windows; bundle runtime assets and installer",
+  "notes": "Rust toolchain, native libraries and target configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 344,
+  "category": "Rust desktop / games",
+  "combination": "Rust + Dioxus",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Cargo build for Windows; bundle runtime assets and installer",
+  "notes": "Rust toolchain, native libraries and target configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 345,
+  "category": "Rust desktop / games",
+  "combination": "Rust + gtk-rs",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Cargo build for Windows; bundle runtime assets and installer",
+  "notes": "Rust toolchain, native libraries and target configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 346,
+  "category": "Rust desktop / games",
+  "combination": "Rust + Bevy",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Cargo build for Windows; bundle runtime assets and installer",
+  "notes": "Rust toolchain, native libraries and target configuration.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 347,
+  "category": "Kotlin desktop",
+  "combination": "Kotlin + Compose Desktop",
+  "projectType": "Desktop GUI application",
+  "approach": "jpackage or Gradle packaging; bundle JVM if needed",
+  "notes": "JVM or native-image packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 348,
+  "category": "Kotlin desktop",
+  "combination": "Kotlin + JavaFX",
+  "projectType": "Desktop GUI application",
+  "approach": "jpackage or Gradle packaging; bundle JVM if needed",
+  "notes": "JVM or native-image packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 349,
+  "category": "Kotlin desktop",
+  "combination": "Kotlin + TornadoFX",
+  "projectType": "Desktop GUI application",
+  "approach": "jpackage or Gradle packaging; bundle JVM if needed",
+  "notes": "JVM or native-image packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 350,
+  "category": "Dart desktop / games",
+  "combination": "Dart + Flutter Windows",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Flutter build windows / engine export",
+  "notes": "Flutter SDK and Windows desktop toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 351,
+  "category": "Dart desktop / games",
+  "combination": "Dart + Flame",
+  "projectType": "Desktop GUI / game application",
+  "approach": "Flutter build windows / engine export",
+  "notes": "Flutter SDK and Windows desktop toolchain required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 352,
+  "category": "Swift / other",
+  "combination": "Swift + SwiftUI (Windows toolchain dependent)",
+  "projectType": "Platform-specific application",
+  "approach": "Custom Windows-compatible build pipeline",
+  "notes": "Windows support is limited and toolchain-dependent.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 353,
+  "category": "Swift / other",
+  "combination": "Swift + WinUI interop",
+  "projectType": "Platform-specific application",
+  "approach": "Custom Windows-compatible build pipeline",
+  "notes": "Windows support is limited and toolchain-dependent.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 354,
+  "category": "Ruby desktop",
+  "combination": "Ruby + Shoes",
+  "projectType": "Desktop GUI application",
+  "approach": "Bundle Ruby runtime and native gems; installer builder",
+  "notes": "Ruby runtime and native gems required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 355,
+  "category": "Ruby desktop",
+  "combination": "Ruby + GTK",
+  "projectType": "Desktop GUI application",
+  "approach": "Bundle Ruby runtime and native gems; installer builder",
+  "notes": "Ruby runtime and native gems required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 356,
+  "category": "Ruby desktop",
+  "combination": "Ruby + FXRuby",
+  "projectType": "Desktop GUI application",
+  "approach": "Bundle Ruby runtime and native gems; installer builder",
+  "notes": "Ruby runtime and native gems required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 357,
+  "category": "PHP web applications",
+  "combination": "PHP + Laravel",
+  "projectType": "Web application / CMS",
+  "approach": "Bundle PHP runtime and local web server, or use a desktop shell",
+  "notes": "Requires PHP runtime, web server and often a database.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 358,
+  "category": "PHP web applications",
+  "combination": "PHP + Symfony",
+  "projectType": "Web application / CMS",
+  "approach": "Bundle PHP runtime and local web server, or use a desktop shell",
+  "notes": "Requires PHP runtime, web server and often a database.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 359,
+  "category": "PHP web applications",
+  "combination": "PHP + CodeIgniter",
+  "projectType": "Web application / CMS",
+  "approach": "Bundle PHP runtime and local web server, or use a desktop shell",
+  "notes": "Requires PHP runtime, web server and often a database.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 360,
+  "category": "PHP web applications",
+  "combination": "PHP + Slim",
+  "projectType": "Web application / CMS",
+  "approach": "Bundle PHP runtime and local web server, or use a desktop shell",
+  "notes": "Requires PHP runtime, web server and often a database.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 361,
+  "category": "PHP web applications",
+  "combination": "PHP + WordPress",
+  "projectType": "Web application / CMS",
+  "approach": "Bundle PHP runtime and local web server, or use a desktop shell",
+  "notes": "Requires PHP runtime, web server and often a database.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 362,
+  "category": "Pascal desktop",
+  "combination": "Pascal + Lazarus / Free Pascal",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile native Windows binary and create installer",
+  "notes": "Compiler and runtime packages.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 363,
+  "category": "Pascal desktop",
+  "combination": "Pascal + Delphi VCL",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile native Windows binary and create installer",
+  "notes": "Compiler and runtime packages.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 364,
+  "category": "Pascal desktop",
+  "combination": "Pascal + Delphi FireMonkey",
+  "projectType": "Native desktop GUI",
+  "approach": "Compile native Windows binary and create installer",
+  "notes": "Compiler and runtime packages.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 365,
+  "category": "Other languages",
+  "combination": "Haskell + GTK",
+  "projectType": "Desktop / web application",
+  "approach": "Language-specific build plus Windows installer",
+  "notes": "Requires language runtime/toolchain and dependency packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 366,
+  "category": "Other languages",
+  "combination": "Haskell + Qt",
+  "projectType": "Desktop / web application",
+  "approach": "Language-specific build plus Windows installer",
+  "notes": "Requires language runtime/toolchain and dependency packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 367,
+  "category": "Other languages",
+  "combination": "OCaml + GTK",
+  "projectType": "Desktop / web application",
+  "approach": "Language-specific build plus Windows installer",
+  "notes": "Requires language runtime/toolchain and dependency packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 368,
+  "category": "Other languages",
+  "combination": "Erlang + wxWidgets",
+  "projectType": "Desktop / web application",
+  "approach": "Language-specific build plus Windows installer",
+  "notes": "Requires language runtime/toolchain and dependency packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 369,
+  "category": "Other languages",
+  "combination": "Elixir + Phoenix",
+  "projectType": "Desktop / web application",
+  "approach": "Language-specific build plus Windows installer",
+  "notes": "Requires language runtime/toolchain and dependency packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 370,
+  "category": "Other languages",
+  "combination": "Scala + JavaFX",
+  "projectType": "Desktop / web application",
+  "approach": "Language-specific build plus Windows installer",
+  "notes": "Requires language runtime/toolchain and dependency packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 371,
+  "category": "Other languages",
+  "combination": "Scala + Compose",
+  "projectType": "Desktop / web application",
+  "approach": "Language-specific build plus Windows installer",
+  "notes": "Requires language runtime/toolchain and dependency packaging.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 372,
+  "category": "Game engines",
+  "combination": "Godot + GDScript",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 373,
+  "category": "Game engines",
+  "combination": "Godot + C#",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 374,
+  "category": "Game engines",
+  "combination": "Unity + C#",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 375,
+  "category": "Game engines",
+  "combination": "Unreal Engine + C++",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 376,
+  "category": "Game engines",
+  "combination": "Unreal Engine + Blueprints",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 377,
+  "category": "Game engines",
+  "combination": "GameMaker",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 378,
+  "category": "Game engines",
+  "combination": "Construct",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 379,
+  "category": "Game engines",
+  "combination": "GDevelop",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 380,
+  "category": "Game engines",
+  "combination": "Defold + Lua",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 381,
+  "category": "Game engines",
+  "combination": "LÖVE + Lua",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 382,
+  "category": "Game engines",
+  "combination": "Solar2D + Lua",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 383,
+  "category": "Game engines",
+  "combination": "Ren'Py + Python",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 384,
+  "category": "Game engines",
+  "combination": "RPG Maker",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 385,
+  "category": "Game engines",
+  "combination": "Clickteam Fusion",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 386,
+  "category": "Game engines",
+  "combination": "MonoGame + C#",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 387,
+  "category": "Game engines",
+  "combination": "Stride + C#",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 388,
+  "category": "Game engines",
+  "combination": "Bevy + Rust",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 389,
+  "category": "Game engines",
+  "combination": "Macroquad + Rust",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 390,
+  "category": "Game engines",
+  "combination": "LibGDX + Java",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 391,
+  "category": "Game engines",
+  "combination": "Heaps + Haxe",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 392,
+  "category": "Game engines",
+  "combination": "HaxeFlixel",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 393,
+  "category": "Game engines",
+  "combination": "OpenFL + Haxe",
+  "projectType": "2D / 3D game",
+  "approach": "Use engine's official Windows export/build pipeline",
+  "notes": "Often needs engine-specific project detection and export templates; not generic ZIP wrapping.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 394,
+  "category": "Special / cross-platform / automation",
+  "combination": "Flutter + Dart (Android project)",
+  "projectType": "Mobile app",
+  "approach": "Not a Windows EXE directly; create a separate Windows desktop target/build",
+  "notes": "Android APK is a different output format.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 395,
+  "category": "Special / cross-platform / automation",
+  "combination": "React Native + JavaScript",
+  "projectType": "Mobile app",
+  "approach": "Needs Windows desktop adaptation or separate Windows target",
+  "notes": "Android/iOS app package is not a Windows desktop EXE.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 396,
+  "category": "Special / cross-platform / automation",
+  "combination": "React Native + Expo",
+  "projectType": "Mobile app",
+  "approach": "Needs Windows-compatible desktop strategy",
+  "notes": "Expo mobile projects do not automatically become Windows apps.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 397,
+  "category": "Special / cross-platform / automation",
+  "combination": "Ionic + Angular",
+  "projectType": "Hybrid mobile/web app",
+  "approach": "Web build + Electron/Capacitor desktop adaptation",
+  "notes": "Capacitor Android/iOS outputs are not Windows EXE.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 398,
+  "category": "Special / cross-platform / automation",
+  "combination": "Ionic + React",
+  "projectType": "Hybrid mobile/web app",
+  "approach": "Web build + Electron/Tauri desktop adaptation",
+  "notes": "Native mobile plugins may not work on Windows.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 399,
+  "category": "Special / cross-platform / automation",
+  "combination": "Ionic + Vue",
+  "projectType": "Hybrid mobile/web app",
+  "approach": "Web build + Electron/Tauri desktop adaptation",
+  "notes": "Native mobile plugins may not work on Windows.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 400,
+  "category": "Special / cross-platform / automation",
+  "combination": "Capacitor + HTML/CSS/JS",
+  "projectType": "Hybrid mobile app",
+  "approach": "Package web assets in Electron/Tauri for desktop",
+  "notes": "Android/iOS project output is not Windows EXE.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 401,
+  "category": "Special / cross-platform / automation",
+  "combination": "Cordova + HTML/CSS/JS",
+  "projectType": "Hybrid mobile app",
+  "approach": "Reuse web layer with desktop shell",
+  "notes": "Cordova plugins need Windows alternatives.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 402,
+  "category": "Special / cross-platform / automation",
+  "combination": "Xamarin / .NET MAUI mobile",
+  "projectType": "Mobile app",
+  "approach": "Build a Windows desktop target if supported",
+  "notes": "APK/IPA cannot simply be converted to EXE.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 403,
+  "category": "Special / cross-platform / automation",
+  "combination": "Unity Android/iOS project",
+  "projectType": "Mobile game",
+  "approach": "Rebuild/export using Windows target",
+  "notes": "Requires Unity project and build environment.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 404,
+  "category": "Special / cross-platform / automation",
+  "combination": "Unreal Android/iOS project",
+  "projectType": "Mobile game",
+  "approach": "Rebuild using Windows target",
+  "notes": "Requires Unreal toolchain and assets.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 405,
+  "category": "Special / cross-platform / automation",
+  "combination": "Dockerized web application",
+  "projectType": "Containerized app",
+  "approach": "Bundle Docker dependency or use a local runtime strategy",
+  "notes": "Docker Desktop is not a portable embedded runtime.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 406,
+  "category": "Special / cross-platform / automation",
+  "combination": "Jupyter Notebook + Python",
+  "projectType": "Notebook / data app",
+  "approach": "Bundle Python/Jupyter or convert UI to local web app",
+  "notes": "Kernel and package environment required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 407,
+  "category": "Special / cross-platform / automation",
+  "combination": "R + Shiny",
+  "projectType": "Data web application",
+  "approach": "Bundle R runtime and launch local server",
+  "notes": "R runtime and packages required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 408,
+  "category": "Special / cross-platform / automation",
+  "combination": "R + Tcl/Tk",
+  "projectType": "Desktop GUI",
+  "approach": "Bundle R runtime and dependencies",
+  "notes": "Native libraries and R packages required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 409,
+  "category": "Special / cross-platform / automation",
+  "combination": "MATLAB App Designer",
+  "projectType": "Scientific desktop app",
+  "approach": "MATLAB Compiler/runtime deployment",
+  "notes": "Licensing and MATLAB Runtime requirements.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 410,
+  "category": "Special / cross-platform / automation",
+  "combination": "LabVIEW",
+  "projectType": "Engineering desktop app",
+  "approach": "LabVIEW Application Builder",
+  "notes": "Requires LabVIEW runtime and licensing.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 411,
+  "category": "Special / cross-platform / automation",
+  "combination": "AutoHotkey",
+  "projectType": "Windows automation",
+  "approach": "Compile .ahk to .exe using AutoHotkey tooling",
+  "notes": "Windows-specific; not a general ZIP web app.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 412,
+  "category": "Special / cross-platform / automation",
+  "combination": "PowerShell scripts",
+  "projectType": "Windows automation",
+  "approach": "Package script with a launcher/installer",
+  "notes": "Execution policy, signing and permissions matter.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 413,
+  "category": "Special / cross-platform / automation",
+  "combination": "Batch / CMD scripts",
+  "projectType": "Windows automation",
+  "approach": "Wrap scripts in installer/launcher",
+  "notes": "Not equivalent to compiling a native app.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 414,
+  "category": "Special / cross-platform / automation",
+  "combination": "Lua + wxLua",
+  "projectType": "Desktop GUI",
+  "approach": "Bundle Lua runtime and native bindings",
+  "notes": "Runtime and native dependencies required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 415,
+  "category": "Special / cross-platform / automation",
+  "combination": "Haxe + OpenFL",
+  "projectType": "Cross-platform app/game",
+  "approach": "Build Windows target using Haxe toolchain",
+  "notes": "Haxe toolchain and target libraries required.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 416,
+  "category": "Python combinations",
+  "combination": "Python + PySide6 + Qt Designer",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 417,
+  "category": "Python combinations",
+  "combination": "Python + PyQt + Qt Designer",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 418,
+  "category": "Python combinations",
+  "combination": "Python + Flask + HTMX",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 419,
+  "category": "Python combinations",
+  "combination": "Python + FastAPI + React",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 420,
+  "category": "Python combinations",
+  "combination": "Python + Django + React",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 421,
+  "category": "Python combinations",
+  "combination": "Python + Flask + Vue",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 422,
+  "category": "Python combinations",
+  "combination": "Python + FastAPI + Vue",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 423,
+  "category": "Python combinations",
+  "combination": "Python + Pygame + SDL",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 424,
+  "category": "Python combinations",
+  "combination": "Python + Panda3D + OpenGL",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 425,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + React + Redux",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 426,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + React + Zustand",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 427,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + Vue + Pinia",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 428,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + Angular + RxJS",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 429,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + Svelte + Stores",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 430,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + Three.js + React Three Fiber",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 431,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + Babylon.js + React",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 432,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + Phaser + Vite",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 433,
+  "category": "JS ecosystem combinations",
+  "combination": "JavaScript + PixiJS + Vite",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 434,
+  "category": "C# hybrid combinations",
+  "combination": "C# + ASP.NET Core + Blazor + WebView2",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 435,
+  "category": "C# hybrid combinations",
+  "combination": "C# + WPF + WebView2",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 436,
+  "category": "C# hybrid combinations",
+  "combination": "C# + WinForms + WebView2",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ },
+ {
+  "id": 437,
+  "category": "C# hybrid combinations",
+  "combination": "C# + Avalonia + WebView",
+  "projectType": "Application using combined ecosystem tools",
+  "approach": "Use the relevant framework build and Windows packaging workflow",
+  "notes": "Combination may require additional runtime, native dependencies or build tooling.",
+  "sourceStatus": "Future / Not verified"
+ }
+]

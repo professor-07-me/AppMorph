@@ -1,0 +1,96 @@
+{
+  "name": "appmorph",
+  "productName": "AppMorph",
+  "version": "1.0.0",
+  "description": "Analyze a project ZIP, check packaging feasibility and build one chosen output format.",
+  "author": {
+    "name": "AppMorph",
+    "email": "maintainer@example.invalid"
+  },
+  "homepage": "https://example.invalid/appmorph",
+  "license": "MIT",
+  "main": "src/main/main.js",
+  "bin": {
+    "appmorph": "src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "electron .",
+    "lint": "eslint src scripts test",
+    "test": "node --test test/core.test.js",
+    "test:ui": "node test/e2e/ui.js",
+    "catalog": "node scripts/classify.js && node scripts/write-readme.js",
+    "verify:adapters": "node scripts/verify-adapters.js",
+    "dist": "electron-builder --publish never",
+    "dist:linux": "electron-builder --linux --publish never",
+    "dist:win": "electron-builder --win --publish never",
+    "dist:mac": "electron-builder --mac --publish never",
+    "validate:installers": "node scripts/validate-installers.js dist"
+  },
+  "dependencies": {
+    "yauzl": "^3.4.0",
+    "yazl": "^3.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "electron": "^38.8.6",
+    "electron-builder": "^26.18.0",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.1",
+    "playwright-core": "^1.66.1"
+  },
+  "build": {
+    "appId": "com.appmorph.desktop",
+    "productName": "AppMorph",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "data/catalog.json",
+      "assets/**/*",
+      "package.json"
+    ],
+    "compression": "normal",
+    "npmRebuild": false,
+    "publish": null,
+    "artifactName": "AppMorph-${version}-${os}-${arch}.${ext}",
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "AppMorph-${version}-Setup-${arch}.${ext}"
+    },
+    "portable": {
+      "artifactName": "AppMorph-${version}-Portable-${arch}.${ext}"
+    },
+    "linux": {
+      "icon": "build/icon.png",
+      "category": "Development",
+      "target": [
+        "AppImage",
+        "deb",
+        "rpm"
+      ],
+      "maintainer": "AppMorph <maintainer@example.invalid>"
+    },
+    "mac": {
+      "icon": "build/icon.png",
+      "category": "public.app-category.developer-tools",
+      "target": [
+        "dmg",
+        "pkg"
+      ],
+      "identity": null
+    }
+  }
+}

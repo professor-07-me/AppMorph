@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+<title>AppMorph</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="brand"><img src="../../assets/icon.png" alt=""><span>AppMorph</span></div>
+  <button id="cmd-open" class="cmd-hint"><span>Search commands</span><kbd>Ctrl K</kbd></button>
+  <nav id="nav"></nav>
+  <div class="side-foot" id="side-foot"></div>
+</aside>
+<main>
+  <header><h1 id="title"></h1><div id="header-actions"></div></header>
+  <section id="view" tabindex="-1"></section>
+</main>
+<div id="toasts" aria-live="polite"></div>
+<dialog id="confirm"><form method="dialog"><h2></h2><p></p><menu><button value="no" class="btn">Cancel</button><button value="yes" class="btn primary">Confirm</button></menu></form></dialog>
+<dialog id="palette"><input id="palette-input" placeholder="Type a command or page…" autocomplete="off"><ul id="palette-list"></ul></dialog>
+<script src="app.js"></script>
+</body>
+</html>
