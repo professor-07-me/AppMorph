@@ -1,0 +1,57 @@
+name: Build AppMorph
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, args: --win nsis portable msi }
+          - { os: ubuntu-latest, args: --linux }
+          - { os: macos-latest, args: --mac dmg }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y rpm xvfb mingw-w64
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - name: UI test (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          xvfb-run -a npm run test:ui
+      - name: UI test
+        if: runner.os != 'Linux'
+        run: npm run test:ui
+      - name: Build installers
+        run: npx electron-builder ${{ matrix.args }} --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - name: Validate and collect
+        run: node scripts/validate-installers.js dist installers
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installers-${{ runner.os }}
+          path: installers/
+          if-no-files-found: error
+  bundle:
+    needs: build
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { pattern: installers-*, path: all, merge-multiple: true }
+      - run: cd all && rm -f SHA256SUMS.txt && sha256sum * > SHA256SUMS.txt && zip -r ../installers.zip .
+      - uses: actions/upload-artifact@v4
+        with: { name: installers, path: installers.zip }
